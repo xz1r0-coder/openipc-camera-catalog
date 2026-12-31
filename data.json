@@ -3860,7 +3860,7 @@
  {
   "id": "n1",
   "model": "中国移动 CMCC-V2 守护版",
-  "brand": "中国移动",
+  "brand": "CMCC",
   "soc": "MSC313E",
   "sensor": "GC2063",
   "wifi": "RTL8188FU",
@@ -3882,7 +3882,7 @@
  {
   "id": "n2",
   "model": "小米 MJSXJ09CM 云台版2K（2025版 IPC029B03）",
-  "brand": "小米 Xiaomi",
+  "brand": "Xiaomi",
   "soc": "SSC323",
   "sensor": "SC3338",
   "wifi": "SSW101B",
@@ -3904,7 +3904,7 @@
  {
   "id": "n3",
   "model": "华为 G55MI-A（和家亲）",
-  "brand": "华为 Huawei",
+  "brand": "Huawei",
   "soc": "GK7205V300（换片）",
   "sensor": "SC403J",
   "wifi": "Hi3881",
@@ -4520,7 +4520,7 @@
  {
   "id": "c28",
   "model": "和家亲 CM3Y v2.0",
-  "brand": "和家亲",
+  "brand": "CMCC",
   "soc": "SSC335",
   "sensor": "SC3335",
   "wifi": "ATBM USB",
@@ -4542,7 +4542,7 @@
  {
   "id": "c31",
   "model": "小米 MJSXJ08CM Mi 360 1080p",
-  "brand": "小米",
+  "brand": "Xiaomi",
   "soc": "SSC323",
   "sensor": "JX-F37",
   "wifi": "SSW101B",
@@ -4608,7 +4608,7 @@
  {
   "id": "c34",
   "model": "雄迈 IVG-G5SF",
-  "brand": "雄迈",
+  "brand": "XiongMai",
   "soc": "GK7205V500",
   "sensor": "SC401AI",
   "wifi": "未知",
@@ -4740,7 +4740,7 @@
  {
   "id": "c40",
   "model": "萤石 Ezviz CS-CV206-C0-3B2WFR-Pro (ezCubePro)",
-  "brand": "萤石",
+  "brand": "Ezviz",
   "soc": "HI3518EV200",
   "sensor": "JXF22",
   "wifi": "Marvell SD8801",
@@ -4894,7 +4894,7 @@
  {
   "id": "c47",
   "model": "小米 MJSXJ03H (T31L版)",
-  "brand": "小米",
+  "brand": "Xiaomi",
   "soc": "T31L",
   "sensor": "JXQ03P",
   "wifi": "未知",

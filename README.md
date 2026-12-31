@@ -54,4 +54,3 @@ OpenIPC builder 支持清单全量图鉴：**165 台**摄像头，含照片、So
 ## 免责声明
 
 本项目为个人整理，照片版权归原厂商 / 商家所有，仅作型号识别参考；刷机有风险，`testing` / `in progress` 状态的型号刷 OpenIPC 前请先查 OpenIPC 官方文档确认。
-"# openipc-camera-catalog" 

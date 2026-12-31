@@ -1,10 +1,10 @@
-# OpenIPC 摄像头支持一览图
+# OpenIPC 可刷摄像头大全
 
-[![165 cameras](https://img.shields.io/badge/cameras-165-blue)](https://xz1r0-coder.github.io/openipc-camera-catalog/)
+[![215 cameras](https://img.shields.io/badge/cameras-215-blue)](https://xz1r0-coder.github.io/openipc-camera-catalog/)
 [![done](https://img.shields.io/badge/OpenIPC%20done-59-green)](https://xz1r0-coder.github.io/openipc-camera-catalog/)
 [![testing](https://img.shields.io/badge/testing-35-orange)](https://xz1r0-coder.github.io/openipc-camera-catalog/)
 
-OpenIPC builder 支持清单全量图鉴：**165 台**摄像头，含照片、SoC、传感器、像素、Wi-Fi 芯片、Flash、形态、OpenIPC 支持状态，以及闲鱼二手价格（部分型号）。
+OpenIPC 可刷摄像头全量图鉴：**215 台**（官方 builder 清单 165 + 官方漏收 2 + 社区方案 48）摄像头，含照片、SoC、传感器、像素、Wi-Fi 芯片、Flash、形态、OpenIPC 支持状态，以及闲鱼二手价格（部分型号）。
 
 ## 👉 在线图鉴（点图进入）
 
@@ -14,7 +14,7 @@ OpenIPC builder 支持清单全量图鉴：**165 台**摄像头，含照片、So
 
 > 首次开启：仓库 Settings → Pages → Source 选 `main` 分支 / `(root)`，等一两分钟即可访问。也可以直接下载 `index.html` 用浏览器打开，照片已嵌入文件，离线可看。
 
-图鉴页可按状态（done / testing / 其他）、品牌筛选，搜索型号 / SoC / 传感器，按闲鱼价排序。
+图鉴页可按状态（done / testing / 其他 / 社区方案）、品牌筛选，搜索型号 / SoC / 传感器，按闲鱼价排序。
 
 ## 闲鱼有售的 done 型号（2027-01-01 实查）
 
@@ -40,15 +40,15 @@ OpenIPC builder 支持清单全量图鉴：**165 台**摄像头，含照片、So
 | `index.html` | 可筛选图鉴页（照片嵌入，离线可看） |
 | `preview.png` | 图鉴预览拼图 |
 | `images/` | README 表格用缩略图 |
-| `cameras.csv` | 165 台结构化数据表（Excel 可直接打开） |
+| `cameras.csv` | 215 台结构化数据表（Excel 可直接打开） |
 | `data.json` | 同一份数据的 JSON 版 |
 
 ## 数据说明
 
-- 清单来源：[OpenIPC/builder](https://github.com/OpenIPC/builder) 支持设备列表
-- 状态统计：done 59 台、testing 35 台、其他 71 台
-- 照片：147 台有图（厂商 / OpenIPC / 零售商产品图，同系列共用与模组图已在卡片注明），18 台无可靠照片标「无图」
-- 闲鱼二手价：2027-01-01 登录实查 done 国内常见 25 款，10 款有整机在售价区间，15 款无在售；其余型号未实查
+- 清单来源：[OpenIPC/builder](https://github.com/OpenIPC/builder) 支持设备列表 165 台 + builder devices 漏收 2 台（393-2M-4G、Aceline AIP-O4）+ 社区方案 48 台（OpenIPC wiki 支持列表、GitHub 第三方仓库如 licensetob/homeguard、博客实机；卡片标注来源，未跑通/未核实的不收）
+- 状态统计：done 59 台、testing 35 台、其他 73 台、社区方案 48 台
+- 照片：182 台有图（厂商 / OpenIPC / 零售商产品图，同系列共用与模组图已在卡片注明），33 台无可靠照片标「无图」
+- 闲鱼二手价：2027-01-01 登录实查 38 款国内型号，新增有价：CMCC-V2 守护版 ¥29-40、华为 G55MI-A ¥35-55、和家亲 CM3Y ¥29.8-45、TP-Link CT3CY ¥28.8-45、小米 MJSXJ09CM ¥68-90 / MJSXJ05CM ¥65-75 / MJSXJ08CM ¥48-60、360 AP6PCM03 ¥35-59、H3C C2041 ¥39-58、海尔 HCC-18B30-U1 ¥56-100；其余未实查
 - 参数不确定的标「未知」，未编造
 
 ## 免责声明
